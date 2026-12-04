@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Improving the Identification of Real-world Malware's DNS Covert Channels Using Locality Sensitive Hashing"
+type: software
+license: MIT
+authors:
+  - family-names: Ruffing
+    given-names: Pascal
+    affiliation: "University of Applied Sciences Worms"
+  - family-names: Petrov
+    given-names: Denis
+    affiliation: "University of Applied Sciences Worms"
+  - family-names: Zillien
+    given-names: Sebastian
+    affiliation: "University of Ulm"
+  - family-names: Wendzel
+    given-names: Steffen
+    affiliation: "University of Ulm"
+keywords:
+  - DNS tunneling
+  - covert channels
+  - malware detection
+  - locality sensitive hashing
+  - Nilsimsa
+preferred-citation:
+  type: article
+  title: "Improving the Identification of Real-world Malware's DNS Covert Channels Using Locality Sensitive Hashing"
+  authors:
+    - family-names: Ruffing
+      given-names: Pascal
+      affiliation: "University of Applied Sciences Worms"
+    - family-names: Petrov
+      given-names: Denis
+      affiliation: "University of Applied Sciences Worms"
+    - family-names: Zillien
+      given-names: Sebastian
+      affiliation: "University of Ulm"
+    - family-names: Wendzel
+      given-names: Steffen
+      affiliation: "University of Ulm"
+  journal: "IEEE Transactions on Dependable and Secure Computing"
+  year: 2027
+  # TODO: add doi, volume, issue and pages

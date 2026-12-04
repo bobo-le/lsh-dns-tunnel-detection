@@ -1,0 +1,38 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets (download separately, see README)
+data/*
+!data/converter.py
+!data/processed/
+data/processed/*
+!data/processed/.gitkeep
+*.pcap
+*.pcapng
+*.csv
+
+# Trained models
+src/models/
+models/
+*.pkl
+*.joblib
+
+# Generated figures
+figures/
