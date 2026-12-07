@@ -38,6 +38,4 @@ preferred-citation:
     - family-names: Wendzel
       given-names: Steffen
       affiliation: "University of Ulm"
-  journal: "IEEE Transactions on Dependable and Secure Computing"
-  year: 2027
-  # TODO: add doi, volume, issue and pages
+  notes: "Under Review"

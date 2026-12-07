@@ -161,9 +161,7 @@ If you use this code, please cite:
 @article{ruffing2027lsh,
   title   = {Improving the Identification of Real-world Malware's DNS Covert Channels Using Locality Sensitive Hashing},
   author  = {Ruffing, Pascal and Petrov, Denis and Zillien, Sebastian and Wendzel, Steffen},
-  journal = {IEEE Transactions on Dependable and Secure Computing},
-  year    = {2027},
-  note    = {TODO: add volume, number, pages and doi}
+  note    = {Under Review}
 }
 ```
 
